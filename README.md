@@ -1,4 +1,4 @@
- - <h1>👋 Hi, It's Aniket</h1>
+ - <h1>👋 Hii, It's Aniket</h1>
 
 - 👀 I’m interested in Learning and Contributing in Open Source
 - 🌱 I’m currently learning DevOps.
