@@ -17,7 +17,7 @@
 
 ---
 
-#### ⚡ When I don't code : **Excercise, Reading **
+#### ⚡ When I don't code : **Exercise, Reading **
 
 ---
 
